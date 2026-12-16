@@ -1,0 +1,805 @@
+{
+  "version": "1.0.0",
+  "theme": {
+    "background": "#FFFFFF",
+    "accent_red": "#ED1C24",
+    "dark_grey": "#333E48",
+    "style": "3D clay / soft rounded icon, unified studio lighting, minimalist ceramic pot, 512x512 PNG"
+  },
+  "popups": {
+    "success": {
+      "id": "Popup_Success",
+      "name": "Cây tiền nở đồng vàng",
+      "file": "Popup_Success.png"
+    },
+    "warning": {
+      "id": "Popup_Warning",
+      "name": "Cảnh báo chi tiêu",
+      "file": "Popup_Warning.png"
+    }
+  },
+  "trees": [
+    {
+      "month_code": "M01",
+      "month_number": 1,
+      "name_vi": "Mai vàng",
+      "name_en": "Yellow Apricot Blossom",
+      "visual_trait": "Vibrant yellow 5-petal apricot blossoms, fresh spring green leaves",
+      "levels": {
+        "L1": "M01_L1.png",
+        "L2": "M01_L2.png",
+        "L3": "M01_L3.png",
+        "L4": "M01_L4.png"
+      }
+    },
+    {
+      "month_code": "M02",
+      "month_number": 2,
+      "name_vi": "Đào tiên",
+      "name_en": "Pink Peach Blossom",
+      "visual_trait": "Soft pastel pink peach blossoms, slender dark-brown branches",
+      "levels": {
+        "L1": "M02_L1.png",
+        "L2": "M02_L2.png",
+        "L3": "M02_L3.png",
+        "L4": "M02_L4.png"
+      }
+    },
+    {
+      "month_code": "M03",
+      "month_number": 3,
+      "name_vi": "Bạch quả",
+      "name_en": "Ginkgo Biloba",
+      "visual_trait": "Iconic fan-shaped golden-yellow ginkgo leaves",
+      "levels": {
+        "L1": "M03_L1.png",
+        "L2": "M03_L2.png",
+        "L3": "M03_L3.png",
+        "L4": "M03_L4.png"
+      }
+    },
+    {
+      "month_code": "M04",
+      "month_number": 4,
+      "name_vi": "Phong đỏ",
+      "name_en": "Red Japanese Maple",
+      "visual_trait": "Star-shaped crimson red maple leaves (#ED1C24 accent)",
+      "levels": {
+        "L1": "M04_L1.png",
+        "L2": "M04_L2.png",
+        "L3": "M04_L3.png",
+        "L4": "M04_L4.png"
+      }
+    },
+    {
+      "month_code": "M05",
+      "month_number": 5,
+      "name_vi": "Tùng bonsai",
+      "name_en": "Pine Bonsai",
+      "visual_trait": "Sculpted dark-green pine needle pads on a winding trunk",
+      "levels": {
+        "L1": "M05_L1.png",
+        "L2": "M05_L2.png",
+        "L3": "M05_L3.png",
+        "L4": "M05_L4.png"
+      }
+    },
+    {
+      "month_code": "M06",
+      "month_number": 6,
+      "name_vi": "Sen đá ngọc",
+      "name_en": "Jade Succulent",
+      "visual_trait": "Plump glossy emerald-green rosette leaves with subtle red tips",
+      "levels": {
+        "L1": "M06_L1.png",
+        "L2": "M06_L2.png",
+        "L3": "M06_L3.png",
+        "L4": "M06_L4.png"
+      }
+    },
+    {
+      "month_code": "M07",
+      "month_number": 7,
+      "name_vi": "Tre ngà",
+      "name_en": "Golden Bamboo",
+      "visual_trait": "Segmented warm golden-ivory stalks with delicate green bamboo leaves",
+      "levels": {
+        "L1": "M07_L1.png",
+        "L2": "M07_L2.png",
+        "L3": "M07_L3.png",
+        "L4": "M07_L4.png"
+      }
+    },
+    {
+      "month_code": "M08",
+      "month_number": 8,
+      "name_vi": "Anh đào",
+      "name_en": "Sakura Cherry Blossom",
+      "visual_trait": "Fluffy clusters of pale sakura pink flowers",
+      "levels": {
+        "L1": "M08_L1.png",
+        "L2": "M08_L2.png",
+        "L3": "M08_L3.png",
+        "L4": "M08_L4.png"
+      }
+    },
+    {
+      "month_code": "M09",
+      "month_number": 9,
+      "name_vi": "Cam tài lộc",
+      "name_en": "Lucky Kumquat",
+      "visual_trait": "Glossy miniature bright orange kumquat fruits among dark green leaves",
+      "levels": {
+        "L1": "M09_L1.png",
+        "L2": "M09_L2.png",
+        "L3": "M09_L3.png",
+        "L4": "M09_L4.png"
+      }
+    },
+    {
+      "month_code": "M10",
+      "month_number": 10,
+      "name_vi": "Hướng dương",
+      "name_en": "Sunflower",
+      "visual_trait": "Cheerful bright yellow petals with a warm dark-brown center",
+      "levels": {
+        "L1": "M10_L1.png",
+        "L2": "M10_L2.png",
+        "L3": "M10_L3.png",
+        "L4": "M10_L4.png"
+      }
+    },
+    {
+      "month_code": "M11",
+      "month_number": 11,
+      "name_vi": "Kim tiền",
+      "name_en": "ZZ Money Plant",
+      "visual_trait": "Thick glossy dark-green oval leaflets along upright stems",
+      "levels": {
+        "L1": "M11_L1.png",
+        "L2": "M11_L2.png",
+        "L3": "M11_L3.png",
+        "L4": "M11_L4.png"
+      }
+    },
+    {
+      "month_code": "M12",
+      "month_number": 12,
+      "name_vi": "Lưỡi hổ",
+      "name_en": "Snake Plant",
+      "visual_trait": "Upright sword-shaped green leaves with golden-yellow edges",
+      "levels": {
+        "L1": "M12_L1.png",
+        "L2": "M12_L2.png",
+        "L3": "M12_L3.png",
+        "L4": "M12_L4.png"
+      }
+    },
+    {
+      "month_code": "M13",
+      "month_number": 13,
+      "name_vi": "Trầu bà vàng",
+      "name_en": "Golden Pothos",
+      "visual_trait": "Heart-shaped cascading green leaves marbled with gold",
+      "levels": {
+        "L1": "M13_L1.png",
+        "L2": "M13_L2.png",
+        "L3": "M13_L3.png",
+        "L4": "M13_L4.png"
+      }
+    },
+    {
+      "month_code": "M14",
+      "month_number": 14,
+      "name_vi": "Phát tài núi",
+      "name_en": "Lucky Dragon Tree",
+      "visual_trait": "Compact woody trunk topped with spiky emerald-green leaf rosettes",
+      "levels": {
+        "L1": "M14_L1.png",
+        "L2": "M14_L2.png",
+        "L3": "M14_L3.png",
+        "L4": "M14_L4.png"
+      }
+    },
+    {
+      "month_code": "M15",
+      "month_number": 15,
+      "name_vi": "Lan hồ điệp",
+      "name_en": "Phalaenopsis Orchid",
+      "visual_trait": "Graceful arching stem with symmetrical white-and-crimson moth orchid blooms",
+      "levels": {
+        "L1": "M15_L1.png",
+        "L2": "M15_L2.png",
+        "L3": "M15_L3.png",
+        "L4": "M15_L4.png"
+      }
+    },
+    {
+      "month_code": "M16",
+      "month_number": 16,
+      "name_vi": "Cúc mâm xôi",
+      "name_en": "Golden Chrysanthemum",
+      "visual_trait": "Dense dome-shaped cluster of tiny golden-yellow chrysanthemum blooms",
+      "levels": {
+        "L1": "M16_L1.png",
+        "L2": "M16_L2.png",
+        "L3": "M16_L3.png",
+        "L4": "M16_L4.png"
+      }
+    },
+    {
+      "month_code": "M17",
+      "month_number": 17,
+      "name_vi": "Hoa giấy",
+      "name_en": "Bougainvillea",
+      "visual_trait": "Vibrant magenta-red papery bracts cascading over a miniature woody vine",
+      "levels": {
+        "L1": "M17_L1.png",
+        "L2": "M17_L2.png",
+        "L3": "M17_L3.png",
+        "L4": "M17_L4.png"
+      }
+    },
+    {
+      "month_code": "M18",
+      "month_number": 18,
+      "name_vi": "Bằng lăng tím",
+      "name_en": "Giant Crape-Myrtle",
+      "visual_trait": "Soft ruffled lavender-purple blossom clusters",
+      "levels": {
+        "L1": "M18_L1.png",
+        "L2": "M18_L2.png",
+        "L3": "M18_L3.png",
+        "L4": "M18_L4.png"
+      }
+    },
+    {
+      "month_code": "M19",
+      "month_number": 19,
+      "name_vi": "Phượng vĩ",
+      "name_en": "Royal Poinciana",
+      "visual_trait": "Feathery fern-like foliage with fiery red-orange blossoms (#ED1C24)",
+      "levels": {
+        "L1": "M19_L1.png",
+        "L2": "M19_L2.png",
+        "L3": "M19_L3.png",
+        "L4": "M19_L4.png"
+      }
+    },
+    {
+      "month_code": "M20",
+      "month_number": 20,
+      "name_vi": "Sứ đại",
+      "name_en": "Frangipani",
+      "visual_trait": "Thick sculptural branches with creamy white-and-gold pinwheel flowers",
+      "levels": {
+        "L1": "M20_L1.png",
+        "L2": "M20_L2.png",
+        "L3": "M20_L3.png",
+        "L4": "M20_L4.png"
+      }
+    },
+    {
+      "month_code": "M21",
+      "month_number": 21,
+      "name_vi": "Vạn niên thanh",
+      "name_en": "Evergreen Dieffenbachia",
+      "visual_trait": "Broad lush green leaves with creamy-white center patterns",
+      "levels": {
+        "L1": "M21_L1.png",
+        "L2": "M21_L2.png",
+        "L3": "M21_L3.png",
+        "L4": "M21_L4.png"
+      }
+    },
+    {
+      "month_code": "M22",
+      "month_number": 22,
+      "name_vi": "Cỏ bốn lá",
+      "name_en": "Four-Leaf Clover",
+      "visual_trait": "Plump lucky four-leaf clovers with dewy emerald sheen",
+      "levels": {
+        "L1": "M22_L1.png",
+        "L2": "M22_L2.png",
+        "L3": "M22_L3.png",
+        "L4": "M22_L4.png"
+      }
+    },
+    {
+      "month_code": "M23",
+      "month_number": 23,
+      "name_vi": "Bàng Singapore",
+      "name_en": "Fiddle Leaf Fig",
+      "visual_trait": "Large sculpted violin-shaped glossy green leaves",
+      "levels": {
+        "L1": "M23_L1.png",
+        "L2": "M23_L2.png",
+        "L3": "M23_L3.png",
+        "L4": "M23_L4.png"
+      }
+    },
+    {
+      "month_code": "M24",
+      "month_number": 24,
+      "name_vi": "Trắc bách diệp",
+      "name_en": "Arborvitae",
+      "visual_trait": "Layered flat-fan cedar-green foliage in a neat cone silhouette",
+      "levels": {
+        "L1": "M24_L1.png",
+        "L2": "M24_L2.png",
+        "L3": "M24_L3.png",
+        "L4": "M24_L4.png"
+      }
+    },
+    {
+      "month_code": "M25",
+      "month_number": 25,
+      "name_vi": "Hoa hồng cổ",
+      "name_en": "Heritage Rose",
+      "visual_trait": "Velvety crimson-red multi-layered rose blooms (#ED1C24)",
+      "levels": {
+        "L1": "M25_L1.png",
+        "L2": "M25_L2.png",
+        "L3": "M25_L3.png",
+        "L4": "M25_L4.png"
+      }
+    },
+    {
+      "month_code": "M26",
+      "month_number": 26,
+      "name_vi": "Mẫu đơn",
+      "name_en": "Peony",
+      "visual_trait": "Lush rounded coral-pink peony blooms with golden stamens",
+      "levels": {
+        "L1": "M26_L1.png",
+        "L2": "M26_L2.png",
+        "L3": "M26_L3.png",
+        "L4": "M26_L4.png"
+      }
+    },
+    {
+      "month_code": "M27",
+      "month_number": 27,
+      "name_vi": "Tulip đỏ",
+      "name_en": "Red Tulip",
+      "visual_trait": "Smooth cup-shaped scarlet-red tulip blooms (#ED1C24) on upright stems",
+      "levels": {
+        "L1": "M27_L1.png",
+        "L2": "M27_L2.png",
+        "L3": "M27_L3.png",
+        "L4": "M27_L4.png"
+      }
+    },
+    {
+      "month_code": "M28",
+      "month_number": 28,
+      "name_vi": "Oải hương",
+      "name_en": "Lavender",
+      "visual_trait": "Slender silvery-green stems topped with fragrant violet flower spikes",
+      "levels": {
+        "L1": "M28_L1.png",
+        "L2": "M28_L2.png",
+        "L3": "M28_L3.png",
+        "L4": "M28_L4.png"
+      }
+    },
+    {
+      "month_code": "M29",
+      "month_number": 29,
+      "name_vi": "Cẩm tú cầu",
+      "name_en": "Hydrangea",
+      "visual_trait": "Round pom-pom clusters of pastel sky-blue and lilac petals",
+      "levels": {
+        "L1": "M29_L1.png",
+        "L2": "M29_L2.png",
+        "L3": "M29_L3.png",
+        "L4": "M29_L4.png"
+      }
+    },
+    {
+      "month_code": "M30",
+      "month_number": 30,
+      "name_vi": "Hoa sen hồng",
+      "name_en": "Pink Lotus",
+      "visual_trait": "Serene layered pink lotus petals rising above round jade lily pads",
+      "levels": {
+        "L1": "M30_L1.png",
+        "L2": "M30_L2.png",
+        "L3": "M30_L3.png",
+        "L4": "M30_L4.png"
+      }
+    },
+    {
+      "month_code": "M31",
+      "month_number": 31,
+      "name_vi": "Súng tím",
+      "name_en": "Purple Water Lily",
+      "visual_trait": "Star-shaped royal purple water lily blooms with golden centers",
+      "levels": {
+        "L1": "M31_L1.png",
+        "L2": "M31_L2.png",
+        "L3": "M31_L3.png",
+        "L4": "M31_L4.png"
+      }
+    },
+    {
+      "month_code": "M32",
+      "month_number": 32,
+      "name_vi": "Xương rồng tai thỏ",
+      "name_en": "Bunny Ears Cactus",
+      "visual_trait": "Cute rounded cactus pads with tiny golden-white polka-dot tufts",
+      "levels": {
+        "L1": "M32_L1.png",
+        "L2": "M32_L2.png",
+        "L3": "M32_L3.png",
+        "L4": "M32_L4.png"
+      }
+    },
+    {
+      "month_code": "M33",
+      "month_number": 33,
+      "name_vi": "Nha đam",
+      "name_en": "Aloe Vera",
+      "visual_trait": "Plump translucent-green spiky rosette leaves",
+      "levels": {
+        "L1": "M33_L1.png",
+        "L2": "M33_L2.png",
+        "L3": "M33_L3.png",
+        "L4": "M33_L4.png"
+      }
+    },
+    {
+      "month_code": "M34",
+      "month_number": 34,
+      "name_vi": "Dừa cạn",
+      "name_en": "Madagascar Periwinkle",
+      "visual_trait": "Cheerful 5-petal rosy-pink flowers with glossy dark leaves",
+      "levels": {
+        "L1": "M34_L1.png",
+        "L2": "M34_L2.png",
+        "L3": "M34_L3.png",
+        "L4": "M34_L4.png"
+      }
+    },
+    {
+      "month_code": "M35",
+      "month_number": 35,
+      "name_vi": "Thiên điểu",
+      "name_en": "Bird of Paradise",
+      "visual_trait": "Striking orange-and-indigo crane-shaped blooms with paddle leaves",
+      "levels": {
+        "L1": "M35_L1.png",
+        "L2": "M35_L2.png",
+        "L3": "M35_L3.png",
+        "L4": "M35_L4.png"
+      }
+    },
+    {
+      "month_code": "M36",
+      "month_number": 36,
+      "name_vi": "Mộc lan",
+      "name_en": "Magnolia",
+      "visual_trait": "Large cup-shaped creamy-ivory and blush-pink magnolia blossoms",
+      "levels": {
+        "L1": "M36_L1.png",
+        "L2": "M36_L2.png",
+        "L3": "M36_L3.png",
+        "L4": "M36_L4.png"
+      }
+    },
+    {
+      "month_code": "M37",
+      "month_number": 37,
+      "name_vi": "Trà mi",
+      "name_en": "Camellia",
+      "visual_trait": "Symmetrical layered ruby-red camellia flowers against glossy dark leaves",
+      "levels": {
+        "L1": "M37_L1.png",
+        "L2": "M37_L2.png",
+        "L3": "M37_L3.png",
+        "L4": "M37_L4.png"
+      }
+    },
+    {
+      "month_code": "M38",
+      "month_number": 38,
+      "name_vi": "Dành dành",
+      "name_en": "Gardenia",
+      "visual_trait": "Creamy-white velvety spiral blooms with rich emerald foliage",
+      "levels": {
+        "L1": "M38_L1.png",
+        "L2": "M38_L2.png",
+        "L3": "M38_L3.png",
+        "L4": "M38_L4.png"
+      }
+    },
+    {
+      "month_code": "M39",
+      "month_number": 39,
+      "name_vi": "Ngọc lan",
+      "name_en": "White Champaca",
+      "visual_trait": "Slender ivory-white fragrant petals on a neat miniature canopy",
+      "levels": {
+        "L1": "M39_L1.png",
+        "L2": "M39_L2.png",
+        "L3": "M39_L3.png",
+        "L4": "M39_L4.png"
+      }
+    },
+    {
+      "month_code": "M40",
+      "month_number": 40,
+      "name_vi": "Nguyệt quế",
+      "name_en": "Orange Jasmine",
+      "visual_trait": "Tiny snow-white star blossoms with glossy citrus-green leaves",
+      "levels": {
+        "L1": "M40_L1.png",
+        "L2": "M40_L2.png",
+        "L3": "M40_L3.png",
+        "L4": "M40_L4.png"
+      }
+    },
+    {
+      "month_code": "M41",
+      "month_number": 41,
+      "name_vi": "Sung bonsai",
+      "name_en": "Cluster Fig Bonsai",
+      "visual_trait": "Gnarled miniature trunk with clusters of plump rosy-green figs",
+      "levels": {
+        "L1": "M41_L1.png",
+        "L2": "M41_L2.png",
+        "L3": "M41_L3.png",
+        "L4": "M41_L4.png"
+      }
+    },
+    {
+      "month_code": "M42",
+      "month_number": 42,
+      "name_vi": "Sanh bonsai",
+      "name_en": "Banyan Bonsai",
+      "visual_trait": "Aerial roots framing a compact, lush green bonsai canopy",
+      "levels": {
+        "L1": "M42_L1.png",
+        "L2": "M42_L2.png",
+        "L3": "M42_L3.png",
+        "L4": "M42_L4.png"
+      }
+    },
+    {
+      "month_code": "M43",
+      "month_number": 43,
+      "name_vi": "Si cảnh",
+      "name_en": "Ficus Microcarpa",
+      "visual_trait": "Thick sculptural S-curve trunk with dense rounded emerald foliage",
+      "levels": {
+        "L1": "M43_L1.png",
+        "L2": "M43_L2.png",
+        "L3": "M43_L3.png",
+        "L4": "M43_L4.png"
+      }
+    },
+    {
+      "month_code": "M44",
+      "month_number": 44,
+      "name_vi": "Lộc vừng",
+      "name_en": "Barringtonia",
+      "visual_trait": "Drooping garlands of delicate crimson-red tassel blossoms",
+      "levels": {
+        "L1": "M44_L1.png",
+        "L2": "M44_L2.png",
+        "L3": "M44_L3.png",
+        "L4": "M44_L4.png"
+      }
+    },
+    {
+      "month_code": "M45",
+      "month_number": 45,
+      "name_vi": "Khế ngọt",
+      "name_en": "Starfruit Tree",
+      "visual_trait": "Cute golden-yellow star-shaped fruits hanging from airy branches",
+      "levels": {
+        "L1": "M45_L1.png",
+        "L2": "M45_L2.png",
+        "L3": "M45_L3.png",
+        "L4": "M45_L4.png"
+      }
+    },
+    {
+      "month_code": "M46",
+      "month_number": 46,
+      "name_vi": "Lựu đỏ",
+      "name_en": "Pomegranate Tree",
+      "visual_trait": "Plump ruby-red pomegranate fruits (#ED1C24) with crown-like calyxes",
+      "levels": {
+        "L1": "M46_L1.png",
+        "L2": "M46_L2.png",
+        "L3": "M46_L3.png",
+        "L4": "M46_L4.png"
+      }
+    },
+    {
+      "month_code": "M47",
+      "month_number": 47,
+      "name_vi": "Táo đỏ",
+      "name_en": "Red Apple Bonsai",
+      "visual_trait": "Glossy bright red miniature apples (#ED1C24) with crisp green leaves",
+      "levels": {
+        "L1": "M47_L1.png",
+        "L2": "M47_L2.png",
+        "L3": "M47_L3.png",
+        "L4": "M47_L4.png"
+      }
+    },
+    {
+      "month_code": "M48",
+      "month_number": 48,
+      "name_vi": "Nho xanh",
+      "name_en": "Green Grapevine",
+      "visual_trait": "Twisted miniature vine holding translucent jade-green grape clusters",
+      "levels": {
+        "L1": "M48_L1.png",
+        "L2": "M48_L2.png",
+        "L3": "M48_L3.png",
+        "L4": "M48_L4.png"
+      }
+    },
+    {
+      "month_code": "M49",
+      "month_number": 49,
+      "name_vi": "Dâu tây",
+      "name_en": "Strawberry Plant",
+      "visual_trait": "Heart-shaped bright red strawberries (#ED1C24) with tiny white flowers",
+      "levels": {
+        "L1": "M49_L1.png",
+        "L2": "M49_L2.png",
+        "L3": "M49_L3.png",
+        "L4": "M49_L4.png"
+      }
+    },
+    {
+      "month_code": "M50",
+      "month_number": 50,
+      "name_vi": "Việt quất",
+      "name_en": "Blueberry Bush",
+      "visual_trait": "Dusty indigo-blue berries clustered among soft sage-green leaves",
+      "levels": {
+        "L1": "M50_L1.png",
+        "L2": "M50_L2.png",
+        "L3": "M50_L3.png",
+        "L4": "M50_L4.png"
+      }
+    },
+    {
+      "month_code": "M51",
+      "month_number": 51,
+      "name_vi": "Chanh vàng",
+      "name_en": "Lemon Tree",
+      "visual_trait": "Bright sunny-yellow lemons with crisp dark-green citrus leaves",
+      "levels": {
+        "L1": "M51_L1.png",
+        "L2": "M51_L2.png",
+        "L3": "M51_L3.png",
+        "L4": "M51_L4.png"
+      }
+    },
+    {
+      "month_code": "M52",
+      "month_number": 52,
+      "name_vi": "Ô liu",
+      "name_en": "Olive Tree",
+      "visual_trait": "Silvery-sage narrow leaves on a graceful Mediterranean trunk",
+      "levels": {
+        "L1": "M52_L1.png",
+        "L2": "M52_L2.png",
+        "L3": "M52_L3.png",
+        "L4": "M52_L4.png"
+      }
+    },
+    {
+      "month_code": "M53",
+      "month_number": 53,
+      "name_vi": "Bạch đàn bạc",
+      "name_en": "Silver Dollar Eucalyptus",
+      "visual_trait": "Round dusty-blue-green coin-shaped leaves along slender stems",
+      "levels": {
+        "L1": "M53_L1.png",
+        "L2": "M53_L2.png",
+        "L3": "M53_L3.png",
+        "L4": "M53_L4.png"
+      }
+    },
+    {
+      "month_code": "M54",
+      "month_number": 54,
+      "name_vi": "Dương xỉ",
+      "name_en": "Boston Fern",
+      "visual_trait": "Arching feathery bright-green fronds in a soft, full mound",
+      "levels": {
+        "L1": "M54_L1.png",
+        "L2": "M54_L2.png",
+        "L3": "M54_L3.png",
+        "L4": "M54_L4.png"
+      }
+    },
+    {
+      "month_code": "M55",
+      "month_number": 55,
+      "name_vi": "Thường xuân",
+      "name_en": "English Ivy",
+      "visual_trait": "Trailing star-shaped deep-green leaves cascading over the pot rim",
+      "levels": {
+        "L1": "M55_L1.png",
+        "L2": "M55_L2.png",
+        "L3": "M55_L3.png",
+        "L4": "M55_L4.png"
+      }
+    },
+    {
+      "month_code": "M56",
+      "month_number": 56,
+      "name_vi": "Monstera",
+      "name_en": "Swiss Cheese Plant",
+      "visual_trait": "Iconic fenestrated glossy tropical green leaves",
+      "levels": {
+        "L1": "M56_L1.png",
+        "L2": "M56_L2.png",
+        "L3": "M56_L3.png",
+        "L4": "M56_L4.png"
+      }
+    },
+    {
+      "month_code": "M57",
+      "month_number": 57,
+      "name_vi": "Chuối cảnh",
+      "name_en": "Ornamental Banana",
+      "visual_trait": "Broad velvety tropical leaves with a cute miniature golden banana hand",
+      "levels": {
+        "L1": "M57_L1.png",
+        "L2": "M57_L2.png",
+        "L3": "M57_L3.png",
+        "L4": "M57_L4.png"
+      }
+    },
+    {
+      "month_code": "M58",
+      "month_number": 58,
+      "name_vi": "Cọ nhật",
+      "name_en": "Parlor Palm",
+      "visual_trait": "Airy pleated fan-like emerald palm fronds",
+      "levels": {
+        "L1": "M58_L1.png",
+        "L2": "M58_L2.png",
+        "L3": "M58_L3.png",
+        "L4": "M58_L4.png"
+      }
+    },
+    {
+      "month_code": "M59",
+      "month_number": 59,
+      "name_vi": "Thông Noel",
+      "name_en": "Miniature Spruce",
+      "visual_trait": "Symmetrical layered pine needles with tiny crimson-and-gold ornaments",
+      "levels": {
+        "L1": "M59_L1.png",
+        "L2": "M59_L2.png",
+        "L3": "M59_L3.png",
+        "L4": "M59_L4.png"
+      }
+    },
+    {
+      "month_code": "M60",
+      "month_number": 60,
+      "name_vi": "Cây Kim Ngân Vàng",
+      "name_en": "Golden Pachira Money Tree",
+      "visual_trait": "Braided trunk crowned with lush 5-leaf canopies and radiant golden coins",
+      "levels": {
+        "L1": "M60_L1.png",
+        "L2": "M60_L2.png",
+        "L3": "M60_L3.png",
+        "L4": "M60_L4.png"
+      }
+    }
+  ],
+  "cdn_base_url": "https://cdn.jsdelivr.net/gh/Richardvu145/money-tree-assets@main/assets_512",
+  "raw_base_url": "https://raw.githubusercontent.com/Richardvu145/money-tree-assets/main/assets_512"
+}
