@@ -6,6 +6,8 @@
     "dark_grey": "#333E48",
     "style": "3D clay / soft rounded icon, unified studio lighting, minimalist ceramic pot, 512x512 PNG"
   },
+  "cdn_base_url": "https://cdn.jsdelivr.net/gh/Richardvu145/money-tree-assets@main/assets_512",
+  "raw_base_url": "https://raw.githubusercontent.com/Richardvu145/money-tree-assets/main/assets_512",
   "popups": {
     "success": {
       "id": "Popup_Success",
@@ -799,7 +801,5 @@
         "L4": "M60_L4.png"
       }
     }
-  ],
-  "cdn_base_url": "https://cdn.jsdelivr.net/gh/Richardvu145/money-tree-assets@main/assets_512",
-  "raw_base_url": "https://raw.githubusercontent.com/Richardvu145/money-tree-assets/main/assets_512"
+  ]
 }
